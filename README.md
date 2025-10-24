@@ -192,5 +192,5 @@ Based on the analysis findings, the following actions are recommended to address
 ## Technical Details
 
 - **Database:** PostgreSQL
-- **Analysis Tools:** PostgreSQL
+- **Analysis Tools:** PostgreSQLو DBeaver, PGadmin
 - **Visualization:** ChatGPT
